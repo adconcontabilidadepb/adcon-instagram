@@ -253,14 +253,14 @@ def card(p, W, H, topo, base, vert="topo", lado="esq"):
 
 
 # --------------------------------------------------------------------------- FAIXAS
-def faixas(p, W, H, topo, base):
+def faixas(p, W, H, topo, base, logo="topo", k=1.0):
     img = foto(p["foto"], W, H, p.get("espelhar", False))
     t = Tela(img)
     lw = 260 if H > 1500 else 240
     lh = LOGO.height * lw / LOGO.width
     x = 60
     sub, itens = corpo(p)
-    fz = 42 if H > 1500 else 38
+    fz = (42 if H > 1500 else 38) * k
     fn, fb = F("mont", "SemiBold", fz), F("mont", "ExtraBold", fz)
     maxw = W - 2 * x - 40
     tl = []
@@ -281,19 +281,25 @@ def faixas(p, W, H, topo, base):
     else:
         selo = p.get("selo", "")
         tit = linhas_titulo(p)
-        s = 132 if H > 1500 else 116
+        s = (132 if H > 1500 else 116) * k
         while max(t.w(l, F("osw", "Bold", s)) for l, _ in tit) > W - 2 * x:
             s -= 2
-    sf = 44
+    sf = 44 * k
     alt = (sf + 18) + 18 + len(tit) * s * 1.1
     if p.get("destaque") and p.get("tipo", "") != "mito":
         alt += 20 + 64 + 18
     alt += 26 + len(bars) * (bh + 6)
+    if logo == "base":
+        alt += 36 + lh
     y = H - base - alt
     grad(img, y - 380, y + 120, 0, 225)
-    grad(img, topo + lh + 120, 0, 0, 120, AZUL)
+    if logo == "topo":
+        grad(img, topo + lh + 120, 0, 0, 120, AZUL)
     t.d = ImageDraw.Draw(img)
-    sombra_logo(img, (W - lw) / 2, topo, lw)
+    if logo == "topo":
+        sombra_logo(img, (W - lw) / 2, topo, lw)
+    else:
+        sombra_logo(img, x, H - base - lh, lw)
     t.d = ImageDraw.Draw(img)
     # selo em faixa azul
     fs = F("osw", "Medium", sf)
@@ -439,6 +445,8 @@ def render(p, i, out):
     def variantes_de(mm):
         if mm == "card":
             return [("card", {"vert": v, "lado": l}) for v in ("topo", "baixo") for l in ("esq", "dir")]
+        if mm == "faixas":
+            return [("faixas", {}), ("faixas", {"k": 0.86}), ("faixas", {"logo": "base"}), ("faixas", {"logo": "base", "k": 0.82})]
         return [(mm, {})]
     pref = variantes_de(m)
     outros = [c for mm in ("card", "faixas") if mm != m for c in variantes_de(mm)]
