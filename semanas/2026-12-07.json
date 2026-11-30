@@ -52,6 +52,19 @@
     "buffer_post_id": null
   },
   {
+    "id": "D08S",
+    "data": "2026-12-08",
+    "hora": "07:30",
+    "formato": "story",
+    "arquivo": "2026-12-08-0730-story-imaculada-conceicao-v1.jpg",
+    "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-08-0730-story-imaculada-conceicao-v1.jpg",
+    "resumo": "Story: Nossa Senhora da Imaculada Conceição (08/12)",
+    "legenda": "",
+    "status": "aprovado",
+    "origem": "arte enviada pelo usuário",
+    "buffer_post_id": null
+  },
+  {
     "id": "D06",
     "pagina_n": 6,
     "data": "2026-12-08",
@@ -62,6 +75,19 @@
     "resumo": "Escala 6x1 acaba em 16/12",
     "legenda": "",
     "status": "aprovado",
+    "buffer_post_id": null
+  },
+  {
+    "id": "D08F",
+    "data": "2026-12-08",
+    "hora": "11:00",
+    "formato": "feed",
+    "arquivo": "2026-12-08-1100-feed-post-imaculada-conceicao-v1.jpg",
+    "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-08-1100-feed-post-imaculada-conceicao-v1.jpg",
+    "resumo": "Post: Nossa Senhora da Imaculada Conceição (08/12)",
+    "legenda": "🙏 08 de dezembro, dia de Nossa Senhora da Imaculada Conceição.\n\nQue a fé e a proteção de Nossa Senhora iluminem você, sua família e o seu trabalho, trazendo paz e esperança para os dias que virão.\n\nHoje é feriado em algumas cidades. Antes de fechar as portas ou de pagar alguma guia, confira se a data é feriado no seu município. Na dúvida, fale com a ADCON. 💙\n\n#imaculadaconceicao #nossasenhora #08dedezembro #fe #adconcontabilidade #patospb #paraiba",
+    "status": "aprovado",
+    "origem": "arte enviada pelo usuário",
     "buffer_post_id": null
   },
   {
