@@ -83,13 +83,12 @@
     "data": "2026-12-08",
     "hora": "18:30",
     "formato": "story",
-    "arquivo": "2026-12-08-1830-story-escala-5x2-ajuda-v4.jpg",
-    "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-08-1830-story-escala-5x2-ajuda-v4.jpg",
+    "arquivo": "2026-12-08-1830-story-escala-5x2-ajuda-v5.jpg",
+    "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-08-1830-story-escala-5x2-ajuda-v5.jpg",
     "resumo": "Chamada: escala 5x2 com a ADCON",
     "legenda": "",
-    "status": "aguardando_aprovacao",
-    "buffer_post_id": null,
-    "nota_status": "usuário pediu imagem que remeta à escala 5x2; nova versão (r7b) aguardando aprovação"
+    "status": "aprovado",
+    "buffer_post_id": null
   },
   {
     "id": "D09",
