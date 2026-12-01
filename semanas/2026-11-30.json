@@ -217,6 +217,34 @@
     "buffer_post_id": null
   },
   {
+    "id": "C01",
+    "data": "2026-12-04",
+    "hora": "11:00",
+    "formato": "carrossel",
+    "arquivo": "2026-12-04-1100-carrossel-casquinha-01-v1.jpg",
+    "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-04-1100-carrossel-casquinha-01-v1.jpg",
+    "arquivos": [
+      "2026-12-04-1100-carrossel-casquinha-01-v1.jpg",
+      "2026-12-04-1100-carrossel-casquinha-02-v1.jpg",
+      "2026-12-04-1100-carrossel-casquinha-03-v1.jpg",
+      "2026-12-04-1100-carrossel-casquinha-04-v1.jpg",
+      "2026-12-04-1100-carrossel-casquinha-05-v1.jpg",
+      "2026-12-04-1100-carrossel-casquinha-06-v1.jpg"
+    ],
+    "urls": [
+      "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-04-1100-carrossel-casquinha-01-v1.jpg",
+      "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-04-1100-carrossel-casquinha-02-v1.jpg",
+      "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-04-1100-carrossel-casquinha-03-v1.jpg",
+      "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-04-1100-carrossel-casquinha-04-v1.jpg",
+      "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-04-1100-carrossel-casquinha-05-v1.jpg",
+      "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-04-1100-carrossel-casquinha-06-v1.jpg"
+    ],
+    "resumo": "Carrossel: O caso da casquinha (CBS/IBS e classificação de produtos)",
+    "legenda": "🍦 Casquinha é sorvete ou bebida láctea? Essa pergunta foi parar no Carf.\n\nO caso mostra algo que vai pesar muito com a reforma tributária: o imposto não depende do nome do produto no cardápio, e sim do que ele é de verdade. Composição, características técnicas e NCM fazem toda a diferença.\n\nCom a chegada da CBS e do IBS, nenhum benefício passa automaticamente para o novo sistema. Cada produto precisa ser conferido com a LC 214/2025 e seus anexos.\n\n👉 Arraste para o lado e veja o que a sua empresa deve fazer agora.\n\nQuer revisar o cadastro de produtos antes de 2027? Fale com a ADCON. 💬\n\n#reformatributaria #cbs #ibs #ncm #classificacaofiscal #contabilidade #empresario #adconcontabilidade #patospb #paraiba",
+    "status": "aprovado",
+    "buffer_post_id": null
+  },
+  {
     "id": "16",
     "data": "2026-12-04",
     "hora": "12:30",
