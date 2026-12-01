@@ -449,6 +449,8 @@ def render(p, i, out):
             return [("faixas", {}), ("faixas", {"k": 0.86}), ("faixas", {"logo": "base"}), ("faixas", {"logo": "base", "k": 0.82})]
         return [(mm, {})]
     pref = variantes_de(m)
+    if p.get("kw"):
+        pref = [(m, p["kw"])] + pref
     outros = [c for mm in ("card", "faixas") if mm != m for c in variantes_de(mm)]
     fotos = [p]
     if os.path.basename(p["foto"])[0] not in SEM_ESPELHO and FACES.get(os.path.basename(p["foto"])):

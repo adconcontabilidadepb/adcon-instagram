@@ -109,6 +109,18 @@
     "buffer_post_id": "6b09c4ee437395ca6eef87d0"
   },
   {
+    "id": "P01",
+    "data": "2026-12-02",
+    "hora": "11:00",
+    "formato": "feed",
+    "arquivo": "2026-12-02-1100-feed-post-pix-sem-ibs-cbs-v1.jpg",
+    "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-02-1100-feed-post-pix-sem-ibs-cbs-v1.jpg",
+    "resumo": "Post: CBS e IBS não incidem sobre o Pix",
+    "legenda": "🚫 CBS e IBS NÃO incidem sobre o Pix!\n\nCom a reforma tributária, voltou a circular o boato de que o Pix vai ser taxado. Não é verdade.\n\n✅ Pela Lei Complementar 214/2025 (art. 4º), o IBS e a CBS incidem sobre operações com bens e serviços.\n✅ O Pix é só o meio de pagamento, não é o que gera o tributo.\n✅ A venda continua tributada normalmente, seja paga em Pix, dinheiro, cartão ou boleto.\n✅ Pix entre amigos ou família, sem venda de bem ou serviço, não gera IBS nem CBS.\n\nFicou com dúvida sobre como a reforma afeta a sua empresa? Fale com a ADCON. 💬\n\n#reformatributaria #pix #ibs #cbs #contabilidade #empresario #adconcontabilidade #patospb #paraiba",
+    "status": "aprovado",
+    "buffer_post_id": null
+  },
+  {
     "id": "09",
     "data": "2026-12-02",
     "hora": "12:30",
@@ -119,6 +131,18 @@
     "legenda": "",
     "status": "agendado",
     "buffer_post_id": "6b09c4f1d5bf252ef53fdfcb"
+  },
+  {
+    "id": "P02",
+    "data": "2026-12-02",
+    "hora": "15:00",
+    "formato": "story",
+    "arquivo": "2026-12-02-1500-story-mito-pix-taxado-v1.jpg",
+    "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-02-1500-story-mito-pix-taxado-v1.jpg",
+    "resumo": "Mito: o Pix vai ser taxado com a reforma",
+    "legenda": "",
+    "status": "aprovado",
+    "buffer_post_id": null
   },
   {
     "id": "10",
