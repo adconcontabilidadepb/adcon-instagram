@@ -213,8 +213,8 @@
     "resumo": "NFS-e no padrão nacional obrigatória",
     "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-04-1-story-nfse-nacional-v3.jpg",
     "legenda": "",
-    "status": "aprovado",
-    "buffer_post_id": null
+    "status": "agendado",
+    "buffer_post_id": "6b113af4a925181f961872a2"
   },
   {
     "id": "C01",
@@ -253,8 +253,8 @@
     "resumo": "3 coisas para revisar antes de janeiro",
     "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-04-2-story-revisar-antes-janeiro-v3.jpg",
     "legenda": "",
-    "status": "aprovado",
-    "buffer_post_id": null
+    "status": "agendado",
+    "buffer_post_id": "6b113af5f79482d77ea27b71"
   },
   {
     "id": "17",
@@ -265,7 +265,7 @@
     "resumo": "Chamada institucional de fim de semana",
     "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-04-3-story-fim-de-semana-v4.jpg",
     "legenda": "",
-    "status": "aprovado",
-    "buffer_post_id": null
+    "status": "agendado",
+    "buffer_post_id": "6b113af5f79482d77ea27bba"
   }
 ]
