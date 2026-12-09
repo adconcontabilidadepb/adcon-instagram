@@ -191,8 +191,8 @@
     "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-10-1230-story-balanco-certo-v3.jpg",
     "resumo": "Para o balanço sair certo",
     "legenda": "",
-    "status": "aprovado",
-    "buffer_post_id": null
+    "status": "agendado",
+    "buffer_post_id": "6b1923dad0d0d7b61165a3aa"
   },
   {
     "id": "D15",
@@ -204,8 +204,8 @@
     "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-10-1830-story-mito-simples-sem-contabilidade-v3.jpg",
     "resumo": "Mito: Simples não precisa de contabilidade",
     "legenda": "",
-    "status": "aprovado",
-    "buffer_post_id": null
+    "status": "agendado",
+    "buffer_post_id": "6b1923db5f26c0863ee283ba"
   },
   {
     "id": "D16",
@@ -230,8 +230,8 @@
     "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-11-1230-story-minimo-subiu-e-agora-v3.jpg",
     "resumo": "O mínimo subiu. E agora?",
     "legenda": "",
-    "status": "aprovado",
-    "buffer_post_id": null
+    "status": "agendado",
+    "buffer_post_id": "6b1923db2af78d4feaaba55d"
   },
   {
     "id": "D18",
@@ -243,7 +243,7 @@
     "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-11-1830-story-sextou-contas-em-dia-v3.jpg",
     "resumo": "Sextou com as contas em dia",
     "legenda": "",
-    "status": "aprovado",
-    "buffer_post_id": null
+    "status": "agendado",
+    "buffer_post_id": "6b1923dc8d93045528a71262"
   }
 ]
