@@ -191,8 +191,8 @@
     "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-18-0830-story-hoje-2-parcela-v3.jpg",
     "resumo": "É hoje: 2ª parcela do 13º",
     "legenda": "",
-    "status": "aprovado",
-    "buffer_post_id": null
+    "status": "agendado",
+    "buffer_post_id": "6b225e9749a8613af82f36e0"
   },
   {
     "id": "D34",
@@ -204,8 +204,8 @@
     "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-18-1230-story-feriado-em-dobro-v3.jpg",
     "resumo": "Trabalho no feriado é pago em dobro",
     "legenda": "",
-    "status": "aprovado",
-    "buffer_post_id": null
+    "status": "agendado",
+    "buffer_post_id": "6b225e9715afc7cfb0aa83c3"
   },
   {
     "id": "D35",
@@ -217,7 +217,7 @@
     "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-18-1830-story-fim-de-semana-18-v4.jpg",
     "resumo": "Chamada de fim de semana",
     "legenda": "",
-    "status": "aprovado",
-    "buffer_post_id": null
+    "status": "agendado",
+    "buffer_post_id": "6b225e98b300b6f92827d3df"
   }
 ]
