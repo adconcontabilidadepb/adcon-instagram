@@ -193,5 +193,17 @@
   "legenda": "",
   "status": "aprovado",
   "buffer_post_id": null
+ },
+ {
+  "id": "D67",
+  "data": "2026-12-30",
+  "hora": "09:00",
+  "formato": "reel",
+  "arquivo": "2026-12-30-0900-reel-mensagem-ano-novo-v3.mp4",
+  "url": "https://raw.githubusercontent.com/adconcontabilidadepb/adcon-instagram/main/artes/2026-12/2026-12-30-0900-reel-mensagem-ano-novo-v3.mp4",
+  "resumo": "Reel: mensagem de Ano Novo",
+  "legenda": "(ver Buffer)",
+  "status": "agendado",
+  "buffer_post_id": "6b244ae1b4fc6995a7cbac01"
  }
 ]
